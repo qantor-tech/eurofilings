@@ -22,18 +22,23 @@ def main():
     if args.identity:
         set_identity(args.identity)
 
-    if args.index:
-        export_index(args.index, args.out or f"eurofilings_{args.index}", args.format, args.year)
-    elif args.company:
-        company = Company(args.company)
-        path = args.out or f"{company.name.lower().replace(' ', '_')}.{args.format}"
-        if args.format == "xlsx":
-            company.to_excel(path, args.year)
-        else:
-            company.to_csv(path, args.year)
-        print(f"Saved {path}")
-    else:
+    if not args.index and not args.company:
         parser.error('give a company name or --index, e.g. eurofilings export "LVMH"')
+
+    # expected problems (unknown company, no reports, no connection) end with one clear line
+    try:
+        if args.index:
+            export_index(args.index, args.out or f"eurofilings_{args.index}", args.format, args.year)
+        else:
+            company = Company(args.company)
+            path = args.out or f"{company.name.lower().replace(' ', '_')}.{args.format}"
+            if args.format == "xlsx":
+                company.to_excel(path, args.year)
+            else:
+                company.to_csv(path, args.year)
+            print(f"Saved {path}")
+    except (ValueError, NotImplementedError, ConnectionError, ImportError) as error:
+        raise SystemExit(f"Error: {error}")
 
 
 if __name__ == "__main__":

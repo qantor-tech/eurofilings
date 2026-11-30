@@ -14,6 +14,7 @@ DATA_DIR = Path(__file__).parent / "data"
 
 identity = None       # contact mail for the User-Agent
 last_request = 0.0    # time of the last request, we send max 1 per second
+hint_shown = False    # the reminder to set an identity is printed once
 
 
 def set_identity(mail: str):
@@ -26,10 +27,13 @@ def set_identity(mail: str):
 
 def get(url, params=None):
     """GET with a pause between requests and a few retries."""
-    global last_request
+    global last_request, hint_shown
     agent = f"eurofilings/{VERSION}"
     if identity:
         agent = f"eurofilings/{VERSION} ({identity})"
+    elif not hint_shown:
+        print('Tip: call ef.set_identity("you@example.com") so that filings.xbrl.org can reach you if needed.')
+        hint_shown = True
 
     # the API answers with an empty body when we are too fast, so we wait and retry
     for wait in [0, 8, 16, 24]:
@@ -71,8 +75,8 @@ def find_entity(name: str) -> dict:
     if len(exact) == 1:
         found = exact
     if len(found) > 1:
-        names = "\n  ".join(found["name"].str[:60])
-        raise ValueError(f"'{name}' matches {len(found)} companies, please use the full name:\n  {names}")
+        names = "\n  ".join(found["name"].str[:60].head(10))
+        raise ValueError(f"'{name}' matches {len(found)} companies, please use the full name, for example:\n  {names}")
     return {"name": found.iloc[0]["name"], "lei": found.iloc[0]["identifier"], "schema": "industrial"}
 
 

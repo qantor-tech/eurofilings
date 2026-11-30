@@ -28,12 +28,14 @@ def to_excel(company, path: str, year: int = None):
     except ImportError:
         raise ImportError("to_excel needs openpyxl, install it with: pip install eurofilings[excel]")
 
+    tables = {SHEETS[s]: company.statement(s, year) for s in STATEMENTS}
+    sources = company.sources()
+    if year is not None:
+        sources = sources.loc[sources["year"] == year]
+
     with pd.ExcelWriter(path, engine="openpyxl") as writer:
-        for statement in STATEMENTS:
-            company.statement(statement, year).to_excel(writer, sheet_name=SHEETS[statement], startrow=1)
-        sources = company.sources()
-        if year is not None:
-            sources = sources.loc[sources["year"] == year]
+        for sheet, table in tables.items():
+            table.to_excel(writer, sheet_name=sheet, startrow=1)
         sources.to_excel(writer, sheet_name="Quellen", index=False)
 
         # --- layout: plain, Arial 10, no gridlines ----
@@ -78,6 +80,9 @@ def export_index(index: str, folder: str, fmt: str = "xlsx", year: int = None):
             print(f"{member['name']}: skipped, insurers have no standard statements in this version")
             continue
         company = Company(member["name"])
+        if year is not None and year not in company.years:
+            print(f"{member['name']}: skipped, no data for {year}")
+            continue
         path = Path(folder) / f"{member['name'].lower().replace(' ', '_')}.{fmt}"
         if fmt == "xlsx":
             to_excel(company, path, year)

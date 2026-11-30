@@ -31,6 +31,7 @@ class Company:
             raise ValueError(f"The reports of {self.name} contain no balance sheet total, "
                              "only the raw numbers in .all_facts are available.")
         self.currency = assets["unit"].iloc[-1].split(":")[-1]
+        self.years = list(check_balance(self.main).index)
         if self.schema == "industrial":
             print_checks(self.name, self.main, self.balance_sheet())
         else:
@@ -47,6 +48,8 @@ class Company:
                                       "in this version, use .facts() for the raw numbers.")
         table, sources = build_statement(self.main, load_mapping(), self.schema, statement, self.name)
         if year is not None:
+            if year not in self.years:
+                raise ValueError(f"{self.name} has no data for {year}. Available years: {self.years}")
             table = table[[year]]
         return table
 
