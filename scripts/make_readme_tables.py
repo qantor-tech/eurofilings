@@ -1,4 +1,4 @@
-"""Build the result tables of the README from real runs (no number is typed by hand)."""
+"""Build the result tables of README and docs/results.md from real runs (no number is typed by hand)."""
 
 import contextlib
 import io
@@ -30,18 +30,18 @@ for _, co in universe.iterrows():
     rows.append(row)
 companies = pd.DataFrame(rows)
 
-lines = ["### All companies", ""]
+# --- README: the short version ----
+lines = []
 for schema in ["industrial", "bank"]:
     part = companies.loc[companies["schema"] == schema]
-    lines.append(f"Fill rate {schema}: {part['cells filled'].sum() / part['cells'].sum():.1%} "
+    lines.append(f"- Fill rate {schema}: {part['cells filled'].sum() / part['cells'].sum():.1%} "
                  f"of {part['cells'].sum():,.0f} cells ({len(part)} companies).")
 failed = companies.loc[companies["failed years"] > 0]
-lines.append(f"Balance sheet check failed for: {', '.join(failed['company']) if len(failed) > 0 else 'no company'}.")
-lines.append("")
-lines.append(companies[["company", "schema", "currency", "years", "balance check", "filled"]].to_markdown(index=False))
+years = companies["balance check"].str.split().str[2].astype(int).sum()
+lines.append(f"- Balance sheet check: ok in {years - companies['failed years'].sum()} of {years} company-years. "
+             f"Failed for: {', '.join(failed['company']) if len(failed) > 0 else 'no company'}.")
 
-# --- 2: the reports checked against the PDF ----
-lines += ["", "### Reports checked against the PDF", ""]
+# --- the reports checked against the PDF ----
 rows = []
 for (name, filing), part in pdf_values.groupby(["company", "filing"], sort=False):
     with contextlib.redirect_stdout(io.StringIO()):
@@ -59,14 +59,24 @@ for (name, filing), part in pdf_values.groupby(["company", "filing"], sort=False
 checked = pd.DataFrame(rows)
 summary = checked.groupby(["company", "year", "document"], sort=False).agg(
     positions=("position", "count"), largest_difference=("diff", lambda d: d.abs().max())).reset_index()
-lines.append(summary.to_markdown(index=False, floatfmt=",.2f"))
-lines += ["", "<details><summary>Every checked number</summary>", "",
-          checked.drop(columns="document").to_markdown(index=False, floatfmt=",.2f"), "", "</details>"]
+lines.append(f"- {len(checked)} numbers from {len(summary)} annual reports compared with the PDF, "
+             f"largest difference {checked['diff'].abs().max():.2f} million:")
+lines += ["", summary.to_markdown(index=False, floatfmt=",.2f"), "",
+          "Every company and every checked number: [docs/results.md](docs/results.md)."]
 
-# --- write the tables between the two markers in the README ----
+# --- docs/results.md: the long tables ----
+long = ["# Results", "", "Built by `scripts/make_readme_tables.py`. No number here is typed by hand.", "",
+        "## All companies", "",
+        companies[["company", "schema", "currency", "years", "balance check", "filled"]].to_markdown(index=False), "",
+        "## Every number checked against the PDF", "", "Values in millions, per-share values in currency units.", "",
+        checked.drop(columns="document").to_markdown(index=False, floatfmt=",.2f"), ""]
+Path("docs").mkdir(exist_ok=True)
+Path("docs/results.md").write_text("\n".join(long))
+
+# --- write the short version between the two markers in the README ----
 readme = Path("README.md").read_text()
 start, end = "<!-- tables:start -->", "<!-- tables:end -->"
 head, rest = readme.split(start)
 tail = rest.split(end)[1]
 Path("README.md").write_text(head + start + "\n" + "\n".join(lines) + "\n" + end + tail)
-print("\n".join(lines[:12]))
+print("\n".join(lines))
