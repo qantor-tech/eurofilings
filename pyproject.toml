@@ -26,5 +26,5 @@ where = ["src"]
 eurofilings = ["data/*.csv"]
 
 [project.urls]
-Homepage = "https://github.com/Qantor-Group/eurofilings"
-Issues = "https://github.com/Qantor-Group/eurofilings/issues"
+Homepage = "https://github.com/qantor-tech/eurofilings"
+Issues = "https://github.com/qantor-tech/eurofilings/issues"
