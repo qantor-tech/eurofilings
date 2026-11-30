@@ -20,6 +20,12 @@ pip install eurofilings            # needs requests, pandas, numpy
 pip install "eurofilings[excel]"   # adds openpyxl for the Excel export
 ```
 
+If you only want the terminal command, or if pip stops with `externally-managed-environment` (Homebrew Python on a Mac does that), use pipx:
+
+```
+pipx install "eurofilings[excel]"
+```
+
 ## Quickstart
 
 ```python
