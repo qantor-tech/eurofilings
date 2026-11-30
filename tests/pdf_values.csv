@@ -1,54 +1,118 @@
 company,filing,year,position,pdf_value,page,document
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,revenue,84683,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,cost_of_sales,-27918,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,gross_profit,56765,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,EBIT,18907,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,income_tax,-5157,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,net_income,12958,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,net_income_parent,12550,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,revenue,84683.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,cost_of_sales,-27918.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,gross_profit,56765.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,EBIT,18907.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,income_tax,-5157.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,net_income,12958.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,net_income_parent,12550.0,4,Comptes consolides au 31 decembre 2024 (AMF filing)
 LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,eps_basic,25.13,4,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,cash,9631,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,current_assets,47471,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,ppe,29886,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,goodwill,20307,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,noncurrent_assets,101719,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,total_assets,149190,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,current_liabilities,33696,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,noncurrent_liabilities,46207,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,equity_parent,67517,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,equity,69287,6,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,CFO,18924,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,taxes_paid,-5531,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,capex,-5531,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,CFI,-6539,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,dividends_paid,-7322,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,CFF,-10716,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,net_change_cash,1749,8,Comptes consolides au 31 decembre 2024 (AMF filing)
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,revenue,214550,3,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,income_tax,-10775,3,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,net_income,16031,3,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,net_income_parent,15758,3,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,eps_basic,6.74,3,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,cash,25844,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,inventories,18868,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,current_assets,96571,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,ppe,109095,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,noncurrent_assets,188916,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,total_assets,285487,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,current_liabilities,87960,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,noncurrent_liabilities,77272,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,equity_parent,117858,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,equity,120255,5,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,CFO,30854,7,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,d_and_a,13107,7,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,capex,-14909,7,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,CFI,-17332,7,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,dividends_paid,-7717,7,Financial statements fourth quarter and full year 2024
-TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,CFF,-14425,7,Financial statements fourth quarter and full year 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_interest_income,46668,415,Annual report on Form 20-F 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,profit_before_tax,19027,415,Annual report on Form 20-F 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_income,13744,415,Annual report on Form 20-F 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_income_parent,12574,415,Annual report on Form 20-F 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,total_assets,1837081,419,Annual report on Form 20-F 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,total_liabilities,1729754,419,Annual report on Form 20-F 2024
-Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,equity,107327,419,Annual report on Form 20-F 2024
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,cash,9631.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,current_assets,47471.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,ppe,29886.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,goodwill,20307.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,noncurrent_assets,101719.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,total_assets,149190.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,current_liabilities,33696.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,noncurrent_liabilities,46207.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,equity_parent,67517.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,equity,69287.0,6,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,CFO,18924.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,taxes_paid,-5531.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,capex,-5531.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,CFI,-6539.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,dividends_paid,-7322.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,CFF,-10716.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+LVMH,IOG4E947OATN0KJYSD45-2024-12-31-ESEF-FR-0,2024,net_change_cash,1749.0,8,Comptes consolides au 31 decembre 2024 (AMF filing)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,revenue,214550.0,3,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,income_tax,-10775.0,3,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,net_income,16031.0,3,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,net_income_parent,15758.0,3,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,eps_basic,6.74,3,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,cash,25844.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,inventories,18868.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,current_assets,96571.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,ppe,109095.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,noncurrent_assets,188916.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,total_assets,285487.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,current_liabilities,87960.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,noncurrent_liabilities,77272.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,equity_parent,117858.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,equity,120255.0,5,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,CFO,30854.0,7,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,d_and_a,13107.0,7,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,capex,-14909.0,7,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,CFI,-17332.0,7,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,dividends_paid,-7717.0,7,Financial statements fourth quarter and full year 2024 (unaudited release)
+TotalEnergies,529900S21EQ1BO4ESM68-2024-12-31-ESEF-FR-0,2024,CFF,-14425.0,7,Financial statements fourth quarter and full year 2024 (unaudited release)
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,total_assets,1837081.0,582,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,total_liabilities,1729754.0,583,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,equity,107327.0,584,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_interest_income,46668.0,585,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,fee_income,17602.0,585,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,fee_expense,-4592.0,585,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,impairment_ifrs9,-12644.0,586,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,profit_before_tax,19027.0,586,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,income_tax,-5283.0,586,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_income,13744.0,586,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_income_parent,12574.0,586,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,eps_basic,0.771,586,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,CFO,-24155.0,594,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,CFI,-3712.0,594,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,CFF,-5510.0,594,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,dividends_paid,-3017.0,594,Annual report 2024 as filed on Form 20-F
+Banco Santander,5493006QMFDDMYWIAM13-2024-12-31-ESEF-ES-0,2024,net_change_cash,-28134.0,595,Annual report 2024 as filed on Form 20-F
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,revenue,28262.9,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,cost_of_sales,-13979.1,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,gross_profit,14283.8,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,EBIT,9937.1,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,finance_costs,-162.6,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,profit_before_tax,9956.9,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,income_tax,-1817.7,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,net_income,8349.0,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,eps_basic,21.23,328,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,cash,12735.9,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,inventories,10891.5,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,current_assets,30357.2,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,ppe,6846.8,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,goodwill,4610.1,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,noncurrent_assets,22209.3,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,total_assets,52566.5,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,current_liabilities,20049.5,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,noncurrent_liabilities,10495.1,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,equity,22021.9,330,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,CFO,12369.7,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,d_and_a,1200.1,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,capex,-2067.2,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,CFI,-3731.8,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,dividends_paid,-2452.9,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,CFF,-2913.1,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,net_change_cash,5731.2,333,2024 Annual Report based on IFRS
+ASML,724500Y6DUVHQD6OXN27-2024-12-31-ESEF-NL-0,2024,taxes_paid,-1098.0,333,2024 Annual Report based on IFRS
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,revenue,38632.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,cost_of_sales,-16288.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,gross_profit,22343.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,EBIT,7554.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,profit_before_tax,7577.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,income_tax,-1700.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,net_income,5877.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,net_income_parent,5866.0,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,eps_basic,1.884,16,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,cash,6382.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,inventories,3321.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,current_assets,16356.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,ppe,10005.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,goodwill,196.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,noncurrent_assets,18358.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,total_assets,34714.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,current_liabilities,10187.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,noncurrent_liabilities,4851.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,equity_parent,19676.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,equity,19676.0,20,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,CFO,9288.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,d_and_a,3174.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,taxes_paid,-1539.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,capex,-2207.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,CFI,-3288.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,dividends_paid,-4797.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)
+Inditex,549300TTCXZOGZM2EY83-2025-01-31-ESEF-ES-0,2024,CFF,-6607.0,22,Consolidated annual accounts 2024 (year ended 31 January 2025)

@@ -35,8 +35,17 @@ def test_to_excel(tmp_path):
     book = openpyxl.load_workbook(tmp_path / "test.xlsx")
     assert book.sheetnames == ["Income Statement", "Balance Sheet", "Cash Flow", "Sources"]
     sheet = book["Income Statement"]
-    assert sheet["B3"].value == 84.683e9                                # full value in the cell
-    assert sheet["B3"].number_format == "#,##0,,"                       # shown in millions
-    assert sheet["B4"].number_format == "0.00"                          # per-share value
-    assert sheet["B3"].font.name == "Arial"
     assert not sheet.sheet_view.showGridLines
+    assert sheet["A1"].value == "Test Co: income statement"
+    assert sheet["E2"].value == 2024                                     # navy header row with the years
+    assert sheet["E2"].fill.fgColor.rgb == "FF10253F"
+    assert sheet["B3"].value == "revenue"
+    assert sheet["C3"].value == "EUR m"
+    assert sheet["E3"].value == 84683                                    # statement sheets are in millions
+    assert sheet["E3"].number_format.startswith("#,##0;")
+    assert sheet["E3"].font.color.rgb == "FF0000FF"                      # numbers from a report are blue
+    assert sheet["E3"].font.name == "Arial"
+    assert sheet["C4"].value == "EUR"                                    # per-share value
+    assert sheet["E4"].number_format == "0.00"
+    assert book["Sources"]["B2"].value == "statement"
+    assert book["Sources"]["E3"].value == 84.683e9                       # the source sheet keeps full units
