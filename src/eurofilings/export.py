@@ -61,6 +61,7 @@ def write_header(ws, title, labels):
     ws.row_dimensions[1].height = 22
     ws.row_dimensions[2].height = 16
     ws["A1"] = title
+    ws["A1"].data_type = "s"          # names come from the reports: always text, never a formula
     ws["A1"].font = Font(name="Arial", size=14, bold=True, color=NAVY)
     for col, label in enumerate(labels, start=2):
         cell = ws.cell(row=2, column=col, value=label)
@@ -127,6 +128,8 @@ def write_sources(ws, title, sources):
             elif name == "year":
                 value = int(value)
             cell = ws.cell(row=row, column=col, value=value)
+            if is_text:
+                cell.data_type = "s"  # text from a report is never run as a formula
             cell.font = Font(name="Arial", size=10, color=BLUE if name == "value" else None)
             cell.alignment = Alignment(horizontal="left" if is_text else "center")
             if name == "value":

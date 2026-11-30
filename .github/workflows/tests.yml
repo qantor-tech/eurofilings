@@ -2,6 +2,10 @@ name: tests
 
 on: [push, pull_request]
 
+# the tests only read the code, so the job gets no write access
+permissions:
+  contents: read
+
 jobs:
   tests:
     runs-on: ubuntu-latest

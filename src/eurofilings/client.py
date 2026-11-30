@@ -1,5 +1,7 @@
 """Download filings from filings.xbrl.org and turn them into a table of facts."""
 
+import json
+import re
 import time
 from pathlib import Path
 
@@ -51,6 +53,13 @@ def get(url, params=None):
     raise ConnectionError(f"No answer from {url} after 4 tries. Check your connection or try again later.")
 
 
+def check_id(text: str) -> str:
+    """Ids from the API end up in file names and URLs, so only letters, digits and dashes may pass."""
+    if not re.fullmatch("[A-Za-z0-9-]+", str(text)):
+        raise ValueError(f"Unexpected id from filings.xbrl.org: {str(text)[:60]!r}")
+    return str(text)
+
+
 def load_universe() -> pd.DataFrame:
     """The companies that ship with the package (name, ticker, LEI, schema)."""
     return pd.read_csv(DATA_DIR / "universe.csv")
@@ -66,7 +75,7 @@ def find_entity(name: str) -> dict:
             return hit.iloc[0][["name", "lei", "schema"]].to_dict()
 
     # not in our list: ask the API, the mapping is then not checked for this company
-    query = '[{"name": "name", "op": "ilike", "val": "%' + name.strip() + '%"}]'
+    query = json.dumps([{"name": "name", "op": "ilike", "val": f"%{name.strip()}%"}])
     data = get(f"{BASE_URL}/api/entities", {"filter": query, "page[size]": 50}).json()["data"]
     found = pd.DataFrame([d["attributes"] for d in data])
     if len(found) == 0:
@@ -83,7 +92,7 @@ def find_entity(name: str) -> dict:
 def list_filings(lei: str) -> pd.DataFrame:
     """All annual reports of one company, newest first (a year can have several filings)."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    path = CACHE_DIR / f"filings_{lei}.csv"
+    path = CACHE_DIR / f"filings_{check_id(lei)}.csv"
 
     # the list of filings changes when a new report comes out, so it is only cached for a day
     if path.exists() and time.time() - path.stat().st_mtime < 24 * 3600:
@@ -135,10 +144,13 @@ def parse_facts(report: dict, fxo_id: str) -> pd.DataFrame:
 def load_facts(fxo_id: str, json_url: str) -> pd.DataFrame:
     """Facts of one filing, from the cache if we already have it."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    path = CACHE_DIR / f"{fxo_id}.csv"
+    path = CACHE_DIR / f"{check_id(fxo_id)}.csv"
 
     # a filing never changes, so the cache file is kept forever
     if not path.exists():
+        # the link must be a path on filings.xbrl.org, never another host
+        if not str(json_url).startswith("/"):
+            raise ValueError(f"Unexpected download link from filings.xbrl.org: {str(json_url)[:60]!r}")
         report = get(BASE_URL + json_url).json()
         parse_facts(report, fxo_id).to_csv(path, index=False)
 

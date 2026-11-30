@@ -46,7 +46,7 @@ for bad in ["import abc", "from abc", "import enum", "from enum", "import loggin
 if re.search(r"^\s*@", code, re.M):
     problems.append("code: decorator")
 imports = set(re.findall(r"^(?:import|from) (\w+)", code, re.M))
-extra = imports - {"time", "pathlib", "argparse", "numpy", "pandas", "requests", "openpyxl", "eurofilings"}
+extra = imports - {"json", "re", "time", "pathlib", "argparse", "numpy", "pandas", "requests", "openpyxl", "eurofilings"}
 if extra:
     problems.append(f"code: unexpected imports {sorted(extra)}")
 
