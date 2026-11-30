@@ -24,3 +24,7 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 eurofilings = ["data/*.csv"]
+
+[project.urls]
+Homepage = "https://github.com/Qantor-Group/eurofilings"
+Issues = "https://github.com/Qantor-Group/eurofilings/issues"

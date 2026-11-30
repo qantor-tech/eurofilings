@@ -1,4 +1,4 @@
-"""Fail if docs or code contain the patterns we decided to avoid (see the build plan)."""
+"""Fail if docs or code contain the patterns we decided to avoid (filler words, dashes, extra classes)."""
 
 import json
 import re
