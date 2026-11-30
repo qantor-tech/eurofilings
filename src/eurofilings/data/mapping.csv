@@ -59,3 +59,34 @@ industrial,cash_flow,capex,PurchaseOfPropertyPlantAndEquipmentAndIntangibleAsset
 industrial,cash_flow,capex,Purchaseofpropertyplantandequipmentandpurchaseofintangibleassetsclassifiedasinvestingactivities,1,Vinci,-1
 industrial,cash_flow,d_and_a,AmortissementsDépréciationsEtPertesDeValeur,1,EssilorLuxottica,1
 industrial,cash_flow,d_and_a,DepreciationOfFixedAssetsRightOfUseAssetsAndImpairmentLosses,1,Hermes,1
+bank,income_statement,net_interest_income,InterestRevenueExpense,1,,1
+bank,income_statement,net_interest_income,NetInterestMargin,1,Intesa Sanpaolo,1
+bank,income_statement,net_interest_income,NetInterestMargin,1,UniCredit,1
+bank,income_statement,fee_income,FeeAndCommissionIncome,1,,1
+bank,income_statement,fee_expense,FeeAndCommissionExpense,1,,-1
+bank,income_statement,impairment_ifrs9,ImpairmentLossImpairmentGainAndReversalOfImpairmentLossDeterminedInAccordanceWithIFRS9,1,,-1
+bank,income_statement,impairment_ifrs9,AdditionToLoanLossProvision,1,ING,-1
+bank,income_statement,profit_before_tax,ProfitLossBeforeTax,1,,1
+bank,income_statement,income_tax,IncomeTaxExpenseContinuingOperations,1,,-1
+bank,income_statement,net_income,ProfitLoss,1,,1
+bank,income_statement,net_income_parent,ProfitLossAttributableToOwnersOfParent,1,,1
+bank,income_statement,eps_basic,BasicEarningsLossPerShare,1,,1
+bank,balance_sheet,cash_central_banks,CashAndBankBalancesAtCentralBanks,1,,1
+bank,balance_sheet,loans_customers,LoansAndAdvancesToCustomers,1,,1
+bank,balance_sheet,loans_customers,FinancialAssetsAtAmortisedCostLoansAndAdvancesToCustomersNoninsuranceActivities,1,BNP Paribas,1
+bank,balance_sheet,total_assets,Assets,1,,1
+bank,balance_sheet,deposits_customers,DepositsFromCustomers,1,,1
+bank,balance_sheet,deposits_customers,FinancialLiabilitiesAtAmortisedCostDepositsFromCustomersNoninsuranceActivities,1,BNP Paribas,1
+bank,balance_sheet,total_liabilities,Liabilities,1,,1
+bank,balance_sheet,equity_parent,EquityAttributableToOwnersOfParent,1,,1
+bank,balance_sheet,equity,Equity,1,,1
+bank,cash_flow,CFO,CashFlowsFromUsedInOperatingActivities,1,,1
+bank,cash_flow,CFI,CashFlowsFromUsedInInvestingActivities,1,,1
+bank,cash_flow,CFI,CashFlowsFromUsedInInvestingActivitiesContinuingOperations,2,,1
+bank,cash_flow,CFF,CashFlowsFromUsedInFinancingActivities,1,,1
+bank,cash_flow,CFF,CashFlowsFromUsedInFinancingActivitiesContinuingOperations,2,,1
+bank,cash_flow,dividends_paid,DividendsPaidClassifiedAsFinancingActivities,1,,-1
+bank,cash_flow,net_change_cash,IncreaseDecreaseInCashAndCashEquivalents,1,,1
+bank,balance_sheet,cash_central_banks,KassaOchTillgodohavandenHosCentralbanker,1,Nordea,1
+bank,balance_sheet,loans_customers,UtlaningTillAllmaenheten,1,Nordea,1
+bank,balance_sheet,deposits_customers,InOchUpplaningFranAllmaenheten,1,Nordea,1

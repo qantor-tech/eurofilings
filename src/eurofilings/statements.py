@@ -108,7 +108,8 @@ def check_balance(facts: pd.DataFrame) -> pd.DataFrame:
 
     # allowed difference: one unit of the precision the company reports in (e.g. 1 million)
     decimals = facts.loc[facts["name"] == "Assets"].set_index("year")["decimals"].fillna(0)
-    check["ok"] = check["diff"].abs() <= 10.0 ** (-decimals)
+    check["tolerance"] = 10.0 ** (-decimals)
+    check["ok"] = check["diff"].abs() <= check["tolerance"]
     return check.loc[check.index >= FIRST_YEAR].sort_index()
 
 
