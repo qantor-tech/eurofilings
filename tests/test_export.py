@@ -33,8 +33,8 @@ def test_to_excel(tmp_path):
     openpyxl = pytest.importorskip("openpyxl")
     export.to_excel(FakeCompany(), tmp_path / "test.xlsx", year=2024)
     book = openpyxl.load_workbook(tmp_path / "test.xlsx")
-    assert book.sheetnames == ["GuV", "Bilanz", "Cashflow", "Quellen"]
-    sheet = book["GuV"]
+    assert book.sheetnames == ["Income Statement", "Balance Sheet", "Cash Flow", "Sources"]
+    sheet = book["Income Statement"]
     assert sheet["B3"].value == 84.683e9                                # full value in the cell
     assert sheet["B3"].number_format == "#,##0,,"                       # shown in millions
     assert sheet["B4"].number_format == "0.00"                          # per-share value

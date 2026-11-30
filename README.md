@@ -33,7 +33,7 @@ lvmh = ef.Company("LVMH")
 lvmh.income_statement()                  # years as columns, positions as rows
 lvmh.balance_sheet(year=2024)
 lvmh.cash_flow()
-lvmh.to_excel("lvmh.xlsx")               # sheets: GuV, Bilanz, Cashflow, Quellen
+lvmh.to_excel("lvmh.xlsx")               # sheets: Income Statement, Balance Sheet, Cash Flow, Sources
 ```
 
 Output of `lvmh.income_statement().drop("eps_basic") / 1e6` (EUR million):
@@ -64,7 +64,7 @@ eurofilings export --index SX5E --year 2024 --format csv
 
 ## Where does a number come from
 
-Every number can be traced back to the report. `lvmh.sources()` and the Excel sheet "Quellen" list, for each cell, the concept, the period and the filing:
+Every number can be traced back to the report. `lvmh.sources()` and the Excel sheet "Sources" list, for each cell, the concept, the period and the filing:
 
 ```
 position          EBIT
@@ -93,7 +93,7 @@ Conventions:
 - Costs and cash outflows are negative (cost_of_sales, income_tax, capex, dividends_paid).
 - The fiscal year is the calendar year in which the period ends. A year that ends January to May counts for the calendar year before. Inditex closes on January 31, 2025 and calls that year 2024, and so does this package.
 - Group figures only. If a company also filed its parent-only accounts, they are left out.
-- If a later report restates an earlier year, the newer number wins. The "Quellen" sheet shows which filing a number comes from.
+- If a later report restates an earlier year, the newer number wins. The "Sources" sheet shows which filing a number comes from.
 
 The companies that ship with version 0.1 are the members of the EURO STOXX 50 as of September 2026, without the 16 German ones (see limits). `Company()` also accepts any other name or LEI that filings.xbrl.org knows, about 7,500 companies. For those the general IFRS mapping is used and nobody has checked the result.
 
@@ -235,7 +235,7 @@ Please read this part before you put the numbers into a model.
 - **Annual reports only.** No half-year or quarterly figures.
 - **Only what the source has.** Some companies miss years: Intesa Sanpaolo has reports for 2021 and 2022 only, Prosus stops with the year ending March 2024 (shown as 2023), Saint-Gobain has no 2024 report (its 2024 numbers come from the comparative column of the 2025 report), and for Air Liquide, Danone, Enel, EssilorLuxottica and LVMH the 2025 report was not there yet in November 2026.
 - **Empty cells.** Many companies do not report a line under a standard IFRS concept. total_liabilities is empty for most industrial companies because they do not tag that subtotal. cost_of_sales and gross_profit do not exist for companies that present costs by nature (Enel, Engie, Eni, Vinci, TotalEnergies). finance_costs and profit_before_tax are often replaced by company-specific lines. net_change_cash is empty when the company only tags the change before currency effects.
-- **Positions that are not fully comparable.** The "Quellen" sheet tells you which case you have.
+- **Positions that are not fully comparable.** The "Sources" sheet tells you which case you have.
   - capex is purchase of property, plant and equipment where the company tags it alone, and PP&E plus intangible assets where it only tags the sum.
   - d_and_a includes impairment losses for companies that only report the combined line (Ahold Delhaize, AB InBev, Danone, Enel, EssilorLuxottica, Hermes, Iberdrola, Saint-Gobain, TotalEnergies).
   - dividends_paid is the total paid, or the part paid to shareholders of the parent if only that is tagged.

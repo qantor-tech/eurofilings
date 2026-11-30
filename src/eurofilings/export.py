@@ -7,7 +7,7 @@ import pandas as pd
 from .client import VERSION, load_universe
 from .statements import STATEMENTS
 
-SHEETS = {"income_statement": "GuV", "balance_sheet": "Bilanz", "cash_flow": "Cashflow"}
+SHEETS = {"income_statement": "Income Statement", "balance_sheet": "Balance Sheet", "cash_flow": "Cash Flow"}
 
 
 def to_csv(company, path: str, year: int = None):
@@ -36,7 +36,7 @@ def to_excel(company, path: str, year: int = None):
     with pd.ExcelWriter(path, engine="openpyxl") as writer:
         for sheet, table in tables.items():
             table.to_excel(writer, sheet_name=sheet, startrow=1)
-        sources.to_excel(writer, sheet_name="Quellen", index=False)
+        sources.to_excel(writer, sheet_name="Sources", index=False)
 
         # --- layout: plain, Arial 10, no gridlines ----
         writer.book.properties.creator = f"eurofilings {VERSION}"
@@ -48,7 +48,7 @@ def to_excel(company, path: str, year: int = None):
             for col in ws.columns:
                 ws.column_dimensions[col[0].column_letter].width = 16
             ws.column_dimensions["A"].width = 26
-            ws.column_dimensions["B"].width = 26 if ws.title == "Quellen" else 16
+            ws.column_dimensions["B"].width = 26 if ws.title == "Sources" else 16
 
         for sheet in SHEETS.values():
             ws = writer.book[sheet]
@@ -61,7 +61,7 @@ def to_excel(company, path: str, year: int = None):
                     cell.number_format = "#,##0,,"
                     if str(ws.cell(row=cell.row, column=1).value).startswith("eps"):
                         cell.number_format = "0.00"
-        writer.book["Quellen"].freeze_panes = "A2"
+        writer.book["Sources"].freeze_panes = "A2"
 
 
 def export_index(index: str, folder: str, fmt: str = "xlsx", year: int = None):
