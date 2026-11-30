@@ -104,13 +104,24 @@ Every company and every checked number: [docs/results.md](docs/results.md).
 
 The PDF numbers are stored with their page in [tests/pdf_values.csv](tests/pdf_values.csv) and run as tests. Each one was read twice, from the text of the PDF and from the rendered page. The allowed difference is 1 million. The five reports are special cases on purpose: many company-specific concepts (LVMH), IFRS next to US GAAP (ASML), USD (TotalEnergies), a fiscal year ending in January (Inditex), a bank (Santander).
 
-## Limits
+## Not covered, and why
+
+| Not covered | Why |
+|---|---|
+| **Germany.** The 16 German members of the index: adidas, Allianz, BASF, Bayer, BMW, Deutsche Bank, Deutsche Börse, DHL Group, Deutsche Telekom, Infineon, Mercedes-Benz, Munich Re, Rheinmetall, SAP, Siemens, Siemens Energy. Every other German company too. | filings.xbrl.org has 0 German reports. The official German register (Unternehmensregister) offers no API and puts a captcha in front of the downloads, so the reports cannot be fetched by a program. |
+| **Ireland and Bulgaria** | Also 0 reports in the source. |
+| **Switzerland, United States** and other countries outside the EU and EEA | Their companies do not file in ESEF. UK, Norway and Iceland are in the source. |
+| **Companies that are not listed on a regulated market** (private companies, growth segments) | The ESEF duty only applies to regulated markets. |
+| **Insurers** (AXA) | They only return raw facts with `facts()`. Their statements need a schema of their own, which does not exist yet. |
+| **Half-year and quarterly figures** | ESEF covers the annual report only. |
+| **Some years of some companies** | The source does not have every report: Intesa Sanpaolo has 2021 and 2022 only, Prosus ends in March 2024, and for Air Liquide, Danone, Enel, EssilorLuxottica and LVMH the 2025 report was not there yet in November 2026. |
+
+Counts are from filings.xbrl.org in November 2026. The EU is building its own access point for these reports (ESAP), which has to be public by July 2027 and may close the German gap.
+
+## Limits of what is covered
 
 Read this before you put the numbers into a model.
 
-- **No German companies.** filings.xbrl.org has no German reports (SAP, Siemens, Allianz: 0 filings, November 2026).
-- **No insurers, no interim reports.** AXA returns raw facts only.
-- **Missing years.** Intesa Sanpaolo has 2021 and 2022 only, Prosus ends in March 2024, and for Air Liquide, Danone, Enel, EssilorLuxottica and LVMH the 2025 report was not in the source yet.
 - **Empty cells are common.** About 14% of the cells are empty because the company does not tag that line: total_liabilities for most industrial companies, cost_of_sales for companies that present costs by nature, net_change_cash when only the change before currency effects is tagged.
 - **Some positions are not fully comparable.** capex is PP&E alone or PP&E plus intangibles, d_and_a includes impairment for nine companies, dividends_paid is the total or only the parent's part. `sources()` names the concept that was used.
 - **Banks are thinner.** Santander does not tag loans and deposits, the Italian banks do not tag total equity. Only Santander is checked against a PDF.
