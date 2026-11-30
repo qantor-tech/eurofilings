@@ -82,7 +82,6 @@ def write_statement(ws, title, table, currency):
     ws.column_dimensions["D"].width = 1
     for col in range(5, 5 + len(years)):
         ws.column_dimensions[get_column_letter(col)].width = 12
-    ws.freeze_panes = "E3"
 
     for row, position in enumerate(table.index, start=3):
         per_share = position.startswith("eps")
@@ -116,7 +115,6 @@ def write_sources(ws, title, sources):
     widths = {"statement": 18, "position": 24, "concept": 60, "filing": 46}
     for col, name in enumerate(sources.columns, start=2):
         ws.column_dimensions[get_column_letter(col)].width = widths.get(name, 16)
-    ws.freeze_panes = "D3"
 
     for row, (_, source) in enumerate(sources.iterrows(), start=3):
         for col, name in enumerate(sources.columns, start=2):
